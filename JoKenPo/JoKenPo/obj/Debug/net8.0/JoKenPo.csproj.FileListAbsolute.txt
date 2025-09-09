@@ -1,0 +1,14 @@
+C:\Users\user\Desktop\atividade TPA\JoKenPo\JoKenPo\bin\Debug\net8.0\JoKenPo.exe
+C:\Users\user\Desktop\atividade TPA\JoKenPo\JoKenPo\bin\Debug\net8.0\JoKenPo.deps.json
+C:\Users\user\Desktop\atividade TPA\JoKenPo\JoKenPo\bin\Debug\net8.0\JoKenPo.runtimeconfig.json
+C:\Users\user\Desktop\atividade TPA\JoKenPo\JoKenPo\bin\Debug\net8.0\JoKenPo.dll
+C:\Users\user\Desktop\atividade TPA\JoKenPo\JoKenPo\bin\Debug\net8.0\JoKenPo.pdb
+C:\Users\user\Desktop\atividade TPA\JoKenPo\JoKenPo\obj\Debug\net8.0\JoKenPo.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\user\Desktop\atividade TPA\JoKenPo\JoKenPo\obj\Debug\net8.0\JoKenPo.AssemblyInfoInputs.cache
+C:\Users\user\Desktop\atividade TPA\JoKenPo\JoKenPo\obj\Debug\net8.0\JoKenPo.AssemblyInfo.cs
+C:\Users\user\Desktop\atividade TPA\JoKenPo\JoKenPo\obj\Debug\net8.0\JoKenPo.csproj.CoreCompileInputs.cache
+C:\Users\user\Desktop\atividade TPA\JoKenPo\JoKenPo\obj\Debug\net8.0\JoKenPo.dll
+C:\Users\user\Desktop\atividade TPA\JoKenPo\JoKenPo\obj\Debug\net8.0\refint\JoKenPo.dll
+C:\Users\user\Desktop\atividade TPA\JoKenPo\JoKenPo\obj\Debug\net8.0\JoKenPo.pdb
+C:\Users\user\Desktop\atividade TPA\JoKenPo\JoKenPo\obj\Debug\net8.0\JoKenPo.genruntimeconfig.cache
+C:\Users\user\Desktop\atividade TPA\JoKenPo\JoKenPo\obj\Debug\net8.0\ref\JoKenPo.dll
